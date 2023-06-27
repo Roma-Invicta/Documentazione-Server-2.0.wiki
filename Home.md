@@ -1,5 +1,5 @@
-# Benvenuto sulla wiki di Roma Invicta RP 2.0!
-## Qui troverai tutte le informazioni sul server
+**Benvenuto sulla wiki di Roma Invicta RP 2.0!**
+Qui troverai tutte le informazioni sul server
 
 
 ***
