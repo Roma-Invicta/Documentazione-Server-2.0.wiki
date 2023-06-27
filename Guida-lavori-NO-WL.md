@@ -40,3 +40,11 @@
 ## Problemi Noti
 
 > :warning: **Attenzione:** Alcune volte lo script fa crashare, tuttavia stiamo già provvedendo a sistemarlo.
+
+# 2. AMA Roma (Spazzini)
+
+## Tutorial
+
+### **1.** Recarsi presso il centro per l'impiego _(civ. 382)_ e selezionare il lavoro di Operatore Ecologico.
+
+### **2.** Recarsi presso la Sede Operativa Rete Ferroviaria Italiana _(civ. 385)_ ed entrare in servizio nel blip apposito.
