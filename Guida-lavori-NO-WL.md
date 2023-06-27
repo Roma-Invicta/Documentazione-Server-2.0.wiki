@@ -17,9 +17,11 @@
 
 ![Scelta linea](https://media.discordapp.net/attachments/1084613690457866375/1123283674213920868/image.png)
 
-> :memo: **Nota:** Le fermate della linea regionale sono principalmente a nord e sono segnate in mappa come _**"Stazione Ferroviaria - Linea Regionale"**_ ed hanno questo logo: ![Cartello FS](https://media.discordapp.net/attachments/1084613690457866375/1123288185645039758/getPic.png?width=671&height=671) .
+> :memo: **Nota:** Le fermate della linea regionale sono principalmente a nord e sono segnate in mappa come _**"Stazione Ferroviaria - Linea Regionale"**_ ed hanno questo logo: 
+![Cartello FS](https://media.discordapp.net/attachments/1084613690457866375/1123288185645039758/getPic.png?width=671&height=671) .
 
-> :memo: **Nota:** Le fermate della linea ["Leonardo Express"](https://www.trenitalia.com/it/treni_regionali/lazio/leonardo_express.html) sono in città, fanno andata e ritorno Aeroporto di Fiumicino - Roma Fori Imperiali e le stazioni sono segnate in mappa mappa come _**"Stazione Ferroviaria - Linea Leonardo Express"**_ ed hanno questo logo: ![Cartello FS](https://media.discordapp.net/attachments/1084613690457866375/1123288185645039758/getPic.png?width=671&height=671) .
+> :memo: **Nota:** Le fermate della linea ["Leonardo Express"](https://www.trenitalia.com/it/treni_regionali/lazio/leonardo_express.html) sono in città, fanno andata e ritorno Aeroporto di Fiumicino - Roma Fori Imperiali e le stazioni sono segnate in mappa mappa come _**"Stazione Ferroviaria - Linea Leonardo Express"**_ ed hanno questo logo: 
+![Cartello FS](https://media.discordapp.net/attachments/1084613690457866375/1123288185645039758/getPic.png?width=671&height=671) .
 
 > :memo: **Nota:** Se la fermata di partenza è distante dalla propria posizione è possibile acquistare nel blip della sede un mezzo aziendale per il costo di €1. ![Veicolo 1](https://media.discordapp.net/attachments/1084613690457866375/1123285664654434314/image.png?width=1196&height=671) ![Veicolo 2](https://media.discordapp.net/attachments/1084613690457866375/1123285730479849633/image.png?width=1190&height=671)
 
