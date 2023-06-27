@@ -17,7 +17,7 @@
 
 ![Scelta linea](https://media.discordapp.net/attachments/1084613690457866375/1123283674213920868/image.png)
 
-> :memo: **Nota:** Le fermate della linea regionale sono principalmente a nord e sono segnate in mappa come _**"Stazione Ferroviaria - Linea Regionale"**_ ed hanno questo logo: ![Cartello FS](https://media.discordapp.net/attachments/1084613690457866375/1123288185645039758/getPic.png?width=671&height=671).
+> :memo: **Nota:** Le fermate della linea regionale sono principalmente a nord e sono segnate in mappa come _**"Stazione Ferroviaria - Linea Regionale"**_ ed hanno questo logo: ![Cartello FS](https://media.discordapp.net/attachments/1084613690457866375/1123288185645039758/getPic.png?width=671&height=671) .
 
 > :memo: **Nota:** Le fermate della linea ["Leonardo Express"](https://www.trenitalia.com/it/treni_regionali/lazio/leonardo_express.html) sono in città, fanno andata e ritorno Aeroporto di Fiumicino - Roma Fori Imperiali e le stazioni sono segnate in mappa mappa come _**"Stazione Ferroviaria - Linea Leonardo Express"**_ ed hanno questo logo: ![Cartello FS](https://media.discordapp.net/attachments/1084613690457866375/1123288185645039758/getPic.png?width=671&height=671) .
 
