@@ -44,9 +44,41 @@
 > :warning: **Attenzione:** Alcune volte lo script fa crashare, tuttavia stiamo già provvedendo a sistemarlo.
 
 # 2. AMA Roma (Spazzini)
+![Logo AMA](https://media.discordapp.net/attachments/1012823427574403135/1128276999673217044/logo-amaroma-home.png)
 
 ## Tutorial
 
 ### **1.** Recarsi presso il centro per l'impiego _(civ. 382)_ e selezionare il lavoro di Operatore Ecologico.
 
 ### **2.** Recarsi presso la Sede Operativa Rete Ferroviaria Italiana _(civ. 385)_ ed entrare in servizio nel blip apposito.
+
+# 3. Autista di Bus (ATAC)
+![Logo ATAC](https://media.discordapp.net/attachments/1012823427574403135/1128277283455647824/Logo_ATAC.png)
+
+## Tutorial
+
+### **1.** Recarsi presso il centro per l'impiego _(civ. 382)_ e selezionare il lavoro di Autista ATAC.
+
+![Centro Impiego](https://media.discordapp.net/attachments/1012823427574403135/1128277486287994881/image.png?width=957&height=671)
+
+### **2.** Recarsi presso il Deposito Autobus _(civ. 207)_.
+
+![Deposito 1](https://media.discordapp.net/attachments/1012823427574403135/1128278087625359381/image.png)
+
+![Deposito 2](https://media.discordapp.net/attachments/1012823427574403135/1128278038296133712/image.png)
+
+### **3.** Posizionati, apri il menu "Fermata" e ritira il bus per cominciare il turno.
+
+![Menu](https://media.discordapp.net/attachments/1012823427574403135/1128278685007495188/image.png?width=1196&height=671)
+
+![Menu 2](https://media.discordapp.net/attachments/1012823427574403135/1128278776707563630/image.png?width=1193&height=671)
+
+![Bus](https://media.discordapp.net/attachments/1012823427574403135/1128278855774380082/image.png?width=1193&height=671)
+
+### 4. Recati presso la fermata segnalata e premi E per far salire/scendere i passeggeri.
+
+![](https://media.discordapp.net/attachments/1012823427574403135/1128279466456645662/image.png?width=1190&height=671)
+
+### 5. Puoi fare tutte le corse che vuoi, per terminare il lavoro fai scendere i passeggeri rimasti e ritorna in sede depositando il bus dal punto in cui l'hai preso.
+
+![Fine Turno](https://media.discordapp.net/attachments/1012823427574403135/1128280574533050558/image.png?width=1193&height=671)
