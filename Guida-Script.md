@@ -14,4 +14,4 @@
 
 ## Problemi Noti
 
-✅ **Stato:** Nessun bug noto.
+> :white_check_mark: **Stato:** Nessun bug noto.
